@@ -62,3 +62,15 @@ data/
 dataset/
 *.mp4
 *.avi
+
+
+
+
+# Ignore trained models
+*.pth
+*.pt
+*.h5
+*.onnx
+
+# Cache
+__pycache__/
