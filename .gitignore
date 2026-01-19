@@ -44,3 +44,21 @@ models/*.pth
 models/*.pt
 weights/
 checkpoints/
+
+# ML model files
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Weights / checkpoints
+weights/
+checkpoints/
+models/*.pt
+models/*.pth
+
+# Datasets / videos
+data/
+dataset/
+*.mp4
+*.avi
