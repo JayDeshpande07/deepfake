@@ -34,3 +34,13 @@ dist/
 .coverage
 htmlcov/
 .pytest_cache/
+
+# Model files / weights
+*.h5
+*.pt
+*.pth
+*.onnx
+models/*.pth
+models/*.pt
+weights/
+checkpoints/
